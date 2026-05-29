@@ -1,0 +1,20 @@
+project:
+  name: "Financial Risk & Advisory Platform"
+  domain: "Finance"
+  api_prefix: "/api/v1"
+model:
+  task: "Binary classification for fraud detection"
+  target_column: "fraud_flag"
+  model_path: "artifacts/models/fraud_model.joblib"
+  metrics_path: "artifacts/metrics/training_metrics.json"
+rag:
+  knowledge_base: "artifacts/knowledge/knowledge_base.csv"
+  embeddings_path: "artifacts/knowledge/knowledge_embeddings.json"
+database:
+  type: "MongoDB or Azure Cosmos DB Mongo API"
+  db_name: "financial_risk_db"
+azure:
+  compute: "Azure App Service"
+  ai: "Azure OpenAI / Azure AI Foundry"
+  search: "Azure AI Search or local vector store"
+  data_engineering: "ADF/Fabric/Databricks style raw-staged-curated flow"
