@@ -1,0 +1,85 @@
+[
+  {
+    "title": "Fraud red flags",
+    "content": "High transaction amount, unusual location, night-time transaction, many transactions in 24 hours, and prior chargebacks increase fraud risk.",
+    "tokens": [
+      "amount",
+      "and",
+      "chargebacks",
+      "flags",
+      "fraud",
+      "high",
+      "hours",
+      "increase",
+      "location",
+      "many",
+      "night-time",
+      "prior",
+      "red",
+      "risk",
+      "transaction",
+      "transactions",
+      "unusual"
+    ]
+  },
+  {
+    "title": "KYC and AML note",
+    "content": "Risk systems should support KYC/AML review workflows and help analysts prioritize suspicious transactions.",
+    "tokens": [
+      "aml",
+      "analysts",
+      "and",
+      "help",
+      "kyc",
+      "kyc/aml",
+      "note",
+      "prioritize",
+      "review",
+      "risk",
+      "should",
+      "support",
+      "suspicious",
+      "systems",
+      "transactions",
+      "workflows"
+    ]
+  },
+  {
+    "title": "Portfolio risk",
+    "content": "Portfolio volatility measures fluctuation in returns. Higher volatility may require diversification and risk review.",
+    "tokens": [
+      "and",
+      "diversification",
+      "fluctuation",
+      "higher",
+      "may",
+      "measures",
+      "portfolio",
+      "require",
+      "returns",
+      "review",
+      "risk",
+      "volatility"
+    ]
+  },
+  {
+    "title": "Advisory disclaimer",
+    "content": "The platform provides analytical support and should not be treated as guaranteed financial advice.",
+    "tokens": [
+      "advice",
+      "advisory",
+      "analytical",
+      "and",
+      "disclaimer",
+      "financial",
+      "guaranteed",
+      "not",
+      "platform",
+      "provides",
+      "should",
+      "support",
+      "the",
+      "treated"
+    ]
+  }
+]
